@@ -1,4 +1,4 @@
-### chap03a/read32.py
+### m03a/read32.py
 my_book = input('What book would you like to read? ')
 
 with open(my_book) as my_open_book:
